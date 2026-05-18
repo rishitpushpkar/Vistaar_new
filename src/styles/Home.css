@@ -1,0 +1,419 @@
+.heroSection {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 5vw;
+  justify-content: center;
+  background-image: url(../assets//images/heroBanner3.svg);
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: cover;
+  color: #000000;
+  width: 100%;
+}
+
+.heroSection .wrapper article > h1 {
+  font-size: 140px;
+  font-weight: 600;
+  line-height: 130px;
+}
+.heroSection .wrapper article > h1:nth-of-type(2) {
+  background-position: -100%;
+  background-size: 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(to left, #c00000, #000000, #c00000);
+  animation: gradientColorAnimation 3s infinite alternate;
+}
+
+.heroSection .wrapper div {
+  width: 30vw;
+  margin: 5% 0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.heroSection .wrapper div p:first-child {
+  font-size: large;
+  text-align: start;
+}
+.heroSection p {
+  width: 70%;
+  text-align: center;
+}
+
+.heroSection .brandSliderContainer .overlay {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(255, 255, 255, 0) 50%,
+    rgba(255, 255, 255, 1) 100%
+  );
+  z-index: 999;
+}
+
+.aboutSection {
+  margin: 0 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.aboutSection figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.aboutSection article h1 {
+  font-size: 80px;
+  font-weight: 700;
+  position: relative;
+  animation: slideFromRight linear;
+  animation-timeline: view();
+  animation-range: cover 0% cover 40%;
+}
+
+.aboutSection figure img {
+  animation: scale linear both;
+  animation-timeline: view();
+  animation-range: cover 0% contain 50%;
+}
+
+.aboutSection article {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  padding-right: 20%;
+}
+
+.aboutSection article p {
+  font-size: 18px;
+  margin: 3% 0;
+  animation: revealFromTop linear both;
+  animation-timeline: view();
+  animation-range: cover 0% contain 30%;
+  background: linear-gradient(90deg, black, transparent);
+  background-size: 800%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.aboutSection article div {
+  display: flex;
+}
+
+.accordionSection {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  padding: 5% 5% 10% 5%;
+}
+
+.accordionSection div h1 {
+  text-align: center;
+  font-weight: 700;
+  text-align: left;
+}
+
+#large-header {
+  position: absolute;
+  top: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+}
+#demo-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.qouteBox {
+  padding: 7% 10%;
+  color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #c00000;
+}
+
+.qouteBox figure blockquote {
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 1%;
+  animation: revealFromTop linear both;
+  animation-timeline: view();
+  animation-range: cover 0% contain 20%;
+  background: linear-gradient(90deg, rgb(255, 255, 255), transparent);
+  background-size: 800%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.qouteBox figure figcaption {
+  font-size: 1rem;
+  width: max-content;
+  font-weight: 500;
+  color: white;
+}
+
+/* ---------------------------------------------------------------------------------Hero Button style-------------------------------------------------- */
+
+.aboutBtn {
+  padding: 0.4rem 1.8em;
+  position: relative;
+  border: 1.5px solid black;
+  overflow: hidden;
+  background-color: transparent;
+  text-align: center;
+  font-size: 16px;
+  transition: 0.3s;
+  z-index: 1;
+  font-family: inherit;
+  color: white;
+}
+
+.aboutBtn::before {
+  content: "";
+  width: 105%;
+  height: 85vw;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+  background: #000000;
+  transition: 0.5s ease;
+  display: block;
+  z-index: -1;
+}
+
+.aboutBtn:hover::before {
+  width: 0;
+}
+
+.aboutBtn:hover {
+  color: #111;
+  border: 1.5px solid black;
+}
+
+.whyUsContainer article .chooseUsCardsBox {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.whyUsContainer {
+  min-height: 100vh;
+  height: 100%;
+  margin: 0 5%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  align-items: center;
+}
+
+.whyUsContainer article h1 {
+  font-size: 60px;
+  font-weight: 700;
+  padding: 0 1rem;
+  animation: slideFromLeft linear both;
+  animation-timeline: view();
+  animation-range: cover 0% contain 50%;
+}
+.whyUsContainer article > p:first-of-type {
+  font-size: 18px;
+  margin-bottom: 2%;
+  padding: 1rem;
+  animation: revealFromTop linear both;
+  animation-timeline: view();
+  animation-range: cover 0% contain 50%;
+  background: linear-gradient(90deg, black, transparent);
+  background-size: 800%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.whyUsContainer figure img {
+  height: 100%;
+  position: relative;
+  animation: scale linear both;
+  animation-timeline: view();
+  animation-range: cover 0% contain 50%;
+}
+
+/* .forMoreBlogs {
+  background-color: var(--theme-red);
+  border-radius: 12px;
+  color: white;
+  margin: 10px;
+  font-size: 2rem;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+.blogSection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.blogSectionHeading {
+  font-size: 60px;
+  font-weight: 700;
+}
+
+.blogSectionContainer > div:nth-of-type(2) {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.blogSectionContainer {
+  margin: 2% 5%;
+}
+
+.blogSectionContainer > div:nth-of-type(2) > button {
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.blogSectionContainer > div:nth-of-type(2) > button:hover {
+  color: var(--theme-red);
+}
+
+/* ---------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+/* ---------------------------------------------------------------------------------------------------------------------------------------------------- */
+
+@media screen and (max-width: 1200px) {
+  .heroSection {
+    background-image: none;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .aboutSection {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+  }
+
+  .heroSection {
+    justify-content: center;
+  }
+
+  .aboutSection article {
+    grid-row: 2/3;
+    padding: 5%;
+  }
+  .aboutSection figure {
+    grid-row: 1/2;
+  }
+  .heroSection .wrapper article > h1 {
+    font-size: 100px;
+    line-height: 130px;
+  }
+
+  .heroSection .wrapper div {
+    width: 100%;
+  }
+
+  .whyUsContainer article .chooseUsCardsBox {
+    grid-template-columns: 1fr;
+  }
+
+  .whyUsContainer {
+    grid-template-columns: 1fr;
+  }
+  .whyUsContainer figure {
+    grid-row: 1/2;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .accordionSection div:first-of-type {
+    grid-column: 1/3;
+    grid-row: 1/2;
+  }
+
+  .aboutSection article h1,
+  .whyUsContainer article h1 {
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  .accordionSection div h1 {
+    margin-bottom: 10%;
+  }
+  .accordionSection div:last-of-type {
+    grid-column: 1/3;
+    grid-row: 2/3;
+  }
+
+  .aboutSection article p {
+    margin: 5% 0;
+  }
+  .aboutSection figure img {
+    height: 60%;
+  }
+
+  .aboutSection article p {
+    font-size: 14px;
+  }
+
+  .aboutSection article div > button:first-of-type {
+    margin-right: 0%;
+  }
+
+  .aboutSection article {
+    padding: 5%;
+  }
+
+  .aboutSection article div {
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .heroSection .wrapper article > h1 {
+    font-size: 50px;
+
+    line-height: normal;
+  }
+  .blogSectionHeading {
+    font-size: 34px;
+  }
+  .blogSectionContainer > div:nth-of-type(2) > button {
+    font-size: 1rem;
+  }
+
+  .qouteBox figure blockquote {
+    font-size: 1rem;
+  }
+  .qouteBox figure figcaption {
+    font-size: 0.6rem;
+  }
+  .blogSectionContainer {
+    margin: 5%;
+  }
+}
+
+@keyframes gradientColorAnimation {
+  0% {
+    background-position: 0 1600px;
+  }
+
+  to {
+    background-position: 1600px 0;
+  }
+}
